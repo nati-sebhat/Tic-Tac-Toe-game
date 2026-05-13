@@ -1,0 +1,45 @@
+body{
+    background-color:black;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column;
+     
+    
+
+
+}
+h1{
+    color:white;
+    text-align: center;
+    
+}
+
+.container{
+    display: grid;
+    margin-top:70px;
+    grid-template-columns: 1fr 1fr 1fr;
+    width:90vw;
+    max-width:690px;
+    height: 490px;
+    gap:5px;
+    margin-bottom:20px;
+}
+.cell{
+    border:1px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size:62px;
+    cursor:pointer;
+    color:white;
+}
+.cell:hover{
+    background-color: lightgrey;
+}
+.cell:active{
+    background-color:darkgrey;
+}
+.status{
+    color:white;
+}
